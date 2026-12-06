@@ -1,0 +1,6 @@
+{
+  "name": "Forever Light — 3D Memory Video Template Studio",
+  "description": "Reusable vertical 9:16 cinematic memory tribute video template studio with 3D depth, editable captions, soft ambient piano, and 1080p export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Cormorant Garamond', Georgia, serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  }
+
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: var(--font-sans);
+    background-color: #120f0d;
+    color: #f5efe6;
+  }
+}
+
+.font-display-serif {
+  font-family: var(--font-display);
+}
+
+.font-editorial-sans {
+  font-family: var(--font-sans);
+}
+
+.font-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom warm subtle scrollbar for compact drawer panels */
+.warm-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.warm-scroll::-webkit-scrollbar-track {
+  background: rgba(24, 19, 16, 0.5);
+}
+
+.warm-scroll::-webkit-scrollbar-thumb {
+  background: rgba(212, 163, 115, 0.35);
+  border-radius: 3px;
+}
+
+.warm-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(212, 163, 115, 0.55);
+}
+
+/* Custom hairline range input */
+input[type='range'].warm-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 4px;
+  background: rgba(245, 239, 230, 0.16);
+  border-radius: 999px;
+  outline: none;
+}
+
+input[type='range'].warm-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 13px;
+  height: 13px;
+  border-radius: 999px;
+  background: #e2b483;
+  cursor: pointer;
+  border: 2px solid #1b1613;
+}
